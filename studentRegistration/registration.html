@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body{
+            background:#fde6e3;
+            font-family:Times New Roman;
+        }
+
+        h1{
+            text-align:center;
+            font-size:50px;
+        }
+
+        table{
+            margin:auto;
+            font-size:28px;
+        }
+
+        td{
+            padding:12px;
+        }
+
+        input, select, textarea{
+            padding:8px;
+            font-size:18px;
+        }
+
+        textarea{
+            width:560px;
+            height:120px;
+        }
+
+        .btn{
+            text-align:center;
+        }
+
+        button{
+            padding:8px 20px;
+            font-size:22px;
+        }
+    </style>
+
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form id="registrationForm">
+
+<table>
+
+<tr>
+<td>Roll No :</td>
+<td><input type="text" id="roll" size="50" required></td>
+</tr>
+
+<tr>
+<td>Student Name :</td>
+<td>
+<input type="text" id="fname" placeholder="First Name" required>
+&nbsp; - &nbsp;
+<input type="text" id="lname" placeholder="Last Name" required>
+</td>
+</tr>
+
+<tr>
+<td>Father's Name :</td>
+<td><input type="text" id="father" size="50" required></td>
+</tr>
+
+<tr>
+<td>Date of Birth :</td>
+<td>
+<input type="date" id="dob" required>
+</td>
+</tr>
+
+<tr>
+<td>Mobile No :</td>
+<td>
++91
+<input type="tel" id="phone" maxlength="10" required>
+</td>
+</tr>
+
+<tr>
+<td>Email ID :</td>
+<td><input type="email" id="email" size="50" required></td>
+</tr>
+
+<tr>
+<td>Password :</td>
+<td><input type="password" id="password" size="50" required></td>
+</tr>
+
+<tr>
+<td>Gender :</td>
+<td>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</td>
+</tr>
+
+<tr>
+<td>Department :</td>
+<td>
+<input type="checkbox"> CSE
+<input type="checkbox"> IT
+<input type="checkbox"> ECE
+<input type="checkbox"> Civil
+<input type="checkbox"> Mech
+</td>
+</tr>
+
+<tr>
+<td>Course :</td>
+<td>
+<select id="course">
+<option>Select Current Course</option>
+<option>B.Tech 1st Year</option>
+<option>B.Tech 2nd Year</option>
+<option>B.Tech 3rd Year</option>
+<option>B.Tech 4th Year</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Student Photo :</td>
+<td><input type="file"></td>
+</tr>
+
+<tr>
+<td>City :</td>
+<td><input type="text" id="city" size="50"></td>
+</tr>
+
+<tr>
+<td>Address :</td>
+<td><textarea id="address"></textarea></td>
+</tr>
+
+<tr>
+<td colspan="2" class="btn">
+<button type="button" onclick="submitForm()">Register</button>
+</td>
+</tr>
+
+</table>
+
+</form>
+
+<p id="confirmation" style="text-align:center;font-size:22px;color:green;"></p>
+
+</body>
+</html>
